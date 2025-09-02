@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div id="main">
+        <div class="container">
+            <nav>
+                <img src="./img/logo.png" alt="" class="logo">
+                <ul class="nav-list">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><button class="btn btn-secondary">202-202-3333</button></li>
+                </ul>
+                <img src="./img/menu-button.jpg" alt="" class="menu-btn">
+            </nav>
+
+            <div class="main-content">
+                <h1 class="intro-heading">
+                    Explore the Nature <br> with us
+                </h1>
+                <h1 class="main-heading">Nature</h1>
+                <p>
+                    look deep into nature and then you will understand everything better.
+                </p>
+                <button class="btn btn-primary">Get Started</button>
+            </div>
+        </div>
+    </div>
+
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+            <h1>Our Services</h1>
+            <div class="line"></div>
+        </div>
+
+        <div class="services">
+            <div class="service">
+            <img src="./img/service-1.png" alt="Web Design">
+            <h3>Web Design</h3>
+            <p>
+          Focus on how you can help and benefit your user. 
+          Use simple words so you don't confuse people.
+            </p>
+        </div>
+
+        <div class="service">
+            <img src="./img/service-2.png" alt="Graphic Design">
+            <h3>Graphic Design</h3>
+            <p>
+                Focus on how you can help and benefit your user. 
+                Use simple words so you don't confuse people.
+            </p>
+        </div>
+
+        <div class="service">
+            <img src="./img/service-3.png" alt="Content Creation">
+                <h3>Content Creation</h3>
+                <p>
+                    Focus on how you can help and benefit your user. 
+                     Use simple words so you don't confuse people.
+                </p>
+            </div>
+        </div>
+  </div>
+    </section>
+
+        
+    </section>
+
+    <section id="testimonial">
+        <div class="container">
+            <img src="./img/quote.png" alt="" class="quote-image">
+            <h1>
+                "Original and with an innate understanding of their customer's needs, 
+                the team at Nature has been a fantastic partner to work with."
+            </h1>
+            <div class="profile">
+                <img src="./img/profile.png" alt="" class="profile-image">
+                <h4>Hank Leo</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-us">
+        <div class="container">
+            <div class="about-content">
+            <h4>ABOUT US</h4>
+            <h1>
+                Tell wedsite visitors who you are and why they should choose your bussiness.
+            </h1>
+            <p>
+                Because when a visitor first lands on your wedsite,you're a stranger to then. 
+                You need to give them a reason to trust you and your business. 
+                They have to get to know you in order to read your blog posts, suscribe to your email list, or buy your products or services.
+            </p>
+            <button class="btn btn-primary">Let's Talk Now</button>
+            </div>
+        <div class="about-image">
+            <img src="./img/about.png" alt="" class="aboutus-image">
+        </div>
+        </div>
+
+    </section>
+
+    <section id="question">
+        <div class="container">
+            <h1>QUESTIONS?</h1>
+            <p>
+                Whether you have a question about features, trials, pricing, need a demo, or anything else, our team is ready to answer all your questions.
+            </p>
+            <button class="btn btn-primary">
+                Contact Us
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <img src="./img/logo.png" alt="" class="footerLogo">  
+            <p>Love Nature by Hank Leo</p>  
+        </div>
+    </footer>
+
+    <script>
+        const navBtn = document.querySelector('.menu-btn');
+        const navList = document.querySelector('.nav-list');
+        navBtn.addEventListener('click', function() {
+            navList.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
